@@ -1,0 +1,13 @@
+{
+    "configurations": [
+    {
+        "type": "lldb",
+        "request": "launch",
+        "name": "Launch",
+        "program": "${workspaceFolder}/drone_debug",
+        "args": ["-m", "OPTTSP"],
+        "stdio": ["sample-c.txt", null, null],
+        "cwd": "${workspaceFolder}"
+    }
+    ]
+}
